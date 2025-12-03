@@ -3,6 +3,9 @@ Author: Abhiram Srisai email:
 Email:abhiram.srisai@gmail.com
 File: tb_mergefiles.sv
 Date: 3rd December 2025
+Description:
+Contents of FileB are appended to FileA. 
+The paths to the files need to be modified in the code below.
 */
 
 module testbench;
